@@ -11,13 +11,13 @@ import matplotlib.pyplot as plt
 N=500
 L = 20
 xoverlambda = np.linspace(-10, 10, N)
-zoverlambda = np.linspace(0,20,N)
+zoverlambda = np.linspace(-10,10,N)
 dzlambda = dxlambda = L/N
 ZLam, XLam = np.meshgrid( zoverlambda, xoverlambda)
 
 
 'fourier coeff'
-fxlambda_f = 0.5
+fxlambda_f = -0.4
 fzlambda_f = np.lib.scimath.sqrt(1-fxlambda_f**2) #handles imaginary
 dfxlambda = 1/dxlambda
 
